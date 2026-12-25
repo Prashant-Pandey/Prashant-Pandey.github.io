@@ -1,0 +1,171 @@
+{
+  "identity": {
+    "name": "Prashant Pandey",
+    "role": "Agentic AI Solutions Architect & Senior Full-Stack Engineer",
+    "eyebrow": "Prashant Pandey · Agentic AI Solutions",
+    "headline": "Architecting reliable multi-agent systems that ship to production.",
+    "subhead": "Multi-agent orchestration, deterministic guardrails and harnesses, and MCP tool-use workflows — backed by senior full-stack and team-lead delivery.",
+    "canonicalUrl": "https://prashantpandey.dev/",
+    "email": "prashantpandey0122@gmail.com",
+    "github": "https://github.com/Prashant-Pandey",
+    "linkedin": "https://www.linkedin.com/in/prashantpandey22/",
+    "sameAs": [
+      "https://prashantpandey.dev/",
+      "https://github.com/Prashant-Pandey",
+      "https://www.linkedin.com/in/prashantpandey22/"
+    ],
+    "location": "Charlotte, NC, USA",
+    "metaTitle": "Prashant Pandey — Agentic AI Solutions & Systems Architecture",
+    "metaDescription": "Prashant Pandey designs and ships production Agentic AI solutions: multi-agent orchestration pipelines, deterministic AI guardrails/harnesses, MCP workflows, and scalable React/TypeScript micro-frontend platforms.",
+    "disambiguation": "This profile identifies Prashant Pandey (prashantpandey.dev, github.com/Prashant-Pandey, linkedin.com/in/prashantpandey22), a software engineer based in Charlotte, NC specializing in Agentic AI solutions and full-stack platform architecture. It is unrelated to other individuals named Prashant Pandey, including prashantpandey.github.io (Northeastern University), github.com/b2pacific, prashantpandey9.in, or prashantpandey.com."
+  },
+  "lastUpdated": "2026-12-24",
+  "proofBar": [
+    "MULTI-AGENT ORCHESTRATION",
+    "AI GUARDRAILS & HARNESSES",
+    "MCP TOOL-USE WORKFLOWS",
+    "PRODUCTION FULL-STACK"
+  ],
+  "capabilities": [
+    {
+      "group": "Agentic AI & Automation",
+      "code": "01",
+      "items": [
+        "Multi-agent orchestration pipelines",
+        "MCP (Model Context Protocol)",
+        "LangChain / LangGraph",
+        "Claude Code CLI & hooks",
+        "Gemini CLI",
+        "Local LLM inference",
+        "Composable n8n-style workflow architectures",
+        "Structured-output contracts"
+      ]
+    },
+    {
+      "group": "Full-Stack & Platform",
+      "code": "02",
+      "items": [
+        "React & Redux",
+        "TypeScript & JavaScript",
+        "Node.js & Java",
+        "MySQL",
+        "Webpack Module Federation micro-frontends",
+        "REST & metadata-driven UI APIs",
+        "AWS & Cloudflare Workers"
+      ]
+    }
+  ],
+  "flagshipProjects": [
+    {
+      "id": "multi-agent-orchestration",
+      "index": "01",
+      "category": "AGENTIC ARCHITECTURE",
+      "title": "Multi-Agent Orchestration Pipeline",
+      "summary": "A parallelized execution pipeline structured as Planner → Scheduler → Parallel Workers → Reviewer → Conflict-Detecting Aggregator. Every stage exchanges typed structured outputs as machine contracts rather than fragile free-text prompts.",
+      "showcaseType": "tracer",
+      "architecture": [
+        "Planner decomposes incoming engineering goals into explicit task DAGs with typed acceptance criteria.",
+        "Scheduler resolves dependency edges and dispatches independent units concurrently to isolated worker agents.",
+        "Reviewer validates each worker artifact against schema, scope, and behavioral constraints before merge.",
+        "Conflict-Detecting Aggregator reconciles overlapping file edits and surfaces contradictions instead of silently overwriting."
+      ],
+      "proof": {
+        "constraint": "Balancing parallel throughput against merge correctness when multiple worker agents modify adjacent files or shared interfaces.",
+        "failureMode": "Silent semantic drift and conflicting edits caused by free-text handoffs between autonomous steps.",
+        "outcome": "Typed structured-output contracts enforce deterministic handoffs across every stage; conflict detection blocks contradictory outputs prior to aggregation."
+      },
+      "stack": ["Multi-Agent DAG", "Structured Outputs", "MCP", "Parallel Execution", "Conflict Detection"]
+    },
+    {
+      "id": "ai-code-enforcement-harness",
+      "index": "02",
+      "category": "AI GUARDRAILS & HARNESSES",
+      "title": "Three-Tier AI Code-Enforcement Harness",
+      "summary": "A deterministic verification harness built on Claude Code hooks for a React micro-frontend platform. Routes every agent-generated change through three escalating gates: Lint Floor → Judge-Agent → Senior-Dev Gate.",
+      "showcaseType": "statemachine",
+      "architecture": [
+        "Tier 1 (Lint Floor): Fast static checks catch syntax, typing, formatting, and forbidden pattern violations before spending model tokens.",
+        "Tier 2 (Judge-Agent): Evaluates architectural alignment against a curated blessed-exemplar library and intercepts violations via exit-2 feedback loops.",
+        "Tier 3 (Senior-Dev Gate): Hard attempt cap stops runaway retry loops and escalates unresolved diffs with structured failure context for human review."
+      ],
+      "proof": {
+        "constraint": "Enforcing team conventions on AI-authored code in a production micro-frontend platform without freezing developer velocity or burning unbounded tokens.",
+        "failureMode": "Infinite agent retry loops and pattern drift where generated code passes unit syntax but violates platform architecture.",
+        "outcome": "exit-2 hook interception feeds actionable diagnostics back into the agent loop while attempt caps bound cost and escalate edge cases cleanly to a senior reviewer."
+      },
+      "stack": ["Claude Code Hooks", "exit-2 Interception", "Attempt Caps", "Blessed Exemplars", "React MFE"]
+    },
+    {
+      "id": "module-federation-platform",
+      "index": "03",
+      "category": "PLATFORM ENGINEERING",
+      "title": "Webpack Module Federation Micro-Frontend Platform",
+      "summary": "Production micro-frontend architecture enabling independent team deployments, concurrent code-splitting, and lazy-loading boundaries across a large B2B SaaS frontend — paired with metadata-driven UI APIs.",
+      "showcaseType": "scrubber",
+      "architecture": [
+        "Decomposed monolithic frontend into independently deployable federated remotes with explicit shared runtime contracts.",
+        "Implemented concurrent code-splitting and route-level lazy-loading to minimize initial payload and isolate release risk.",
+        "Paired public metadata extraction with private UI generation APIs to drive repeatable SaaS workflows from the server."
+      ],
+      "proof": {
+        "constraint": "Enabling multiple engineering teams to ship independently without runtime dependency version skew or duplicated vendor bundles.",
+        "failureMode": "Tightly coupled monolith deployments slowing release cadence and inflating shared bundle weight across unrelated views.",
+        "outcome": "~80% faster deploy times via independent team releases; 25% bundle size reduction through reusable component refactoring and 70% server-driven metadata SaaS workflows (PhoneX Inc.)."
+      },
+      "stack": ["Webpack Module Federation", "React", "TypeScript", "Code Splitting", "Metadata-Driven UI"]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "PhoneX Inc. (PhoneX Holdings LLC)",
+      "location": "Charlotte, NC",
+      "period": "Jan 2021 – Present",
+      "highlights": [
+        "Architected Webpack Module Federation micro-frontend platform enabling independent team deployments and concurrent lazy-loading (~80% faster deploy times).",
+        "Delivered 70% server-driven metadata SaaS UI by extracting metadata via public APIs and generating dynamic UI elements via private APIs.",
+        "Reduced bundle size by 25% through reusable component architecture and targeted refactoring; optimized AG-Grid rendering by 40% via dynamic row heights and filter tuning."
+      ]
+    },
+    {
+      "role": "Full Stack Engineer",
+      "company": "Technosys Security Systems Pvt. Ltd.",
+      "location": "India",
+      "period": "Aug 2018 – Jun 2019",
+      "highlights": [
+        "Improved build efficiency of an automated Android app development tool by 20% using custom request load balancing, Gradle optimization, and code minification (Node.js, JavaScript, React Native)."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Science in Information Technology",
+      "institution": "University of North Carolina at Charlotte",
+      "period": "2019 – 2021"
+    },
+    {
+      "degree": "Bachelor of Technology in Computer Science & Engineering",
+      "institution": "JECRC University, India",
+      "period": "2014 – 2018"
+    }
+  ],
+  "credentials": [
+    {
+      "name": "Anthropic AI Credentials",
+      "issuer": "Anthropic",
+      "note": "Earned certificate"
+    },
+    {
+      "name": "Google AI Architect Certificate",
+      "issuer": "Google",
+      "note": "Earned certificate"
+    }
+  ],
+  "excludedLegacy": [
+    "ppandey3@uncc.edu",
+    "prashant.pandey.dev@gmail.com",
+    "b070b5105",
+    "UA-81903284-1",
+    "formspree.io"
+  ]
+}

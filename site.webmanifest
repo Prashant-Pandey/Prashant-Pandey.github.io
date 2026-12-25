@@ -1,19 +1,21 @@
 {
-    "name": "Prashant Pandey Portfolio",
-    "short_name": "PP",
-    "icons": [
-        {
-            "src": "./favicons/android-chrome-192x192.png",
-            "sizes": "192x192",
-            "type": "image/png"
-        },
-        {
-            "src": "./favicons/android-chrome-512x512.png",
-            "sizes": "512x512",
-            "type": "image/png"
-        }
-    ],
-    "theme_color": "#000000",
-    "background_color": "#ffffff",
-    "display": "standalone"
+  "name": "Prashant Pandey — Agentic AI Solutions",
+  "short_name": "Prashant Pandey",
+  "description": "Multi-agent orchestration, AI guardrails/harnesses, MCP workflows, and production full-stack engineering.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#F6F4EF",
+  "theme_color": "#F6F4EF",
+  "icons": [
+    {
+      "src": "/favicons/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicons/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }

@@ -1,23 +1,16 @@
 {
-  "name": "prashant_pandey_portfolio",
-  "version": "1.0.0",
-  "description": "it contains cv and other hiring information",
-  "main": "index.html",
-  "dependencies": {
-    "typed.js": "^2.0.10"
-  },
-  "devDependencies": {},
+  "name": "prashantpandey-dev",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Prashant Pandey — Agentic AI Solutions portfolio & machine-readable dossier",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "dev": "node scripts/serve.mjs",
+    "preview": "node scripts/serve.mjs"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Prashant-Pandey/Prashant-Pandey.github.io.git"
-  },
-  "author": "Prashant Pandey",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/Prashant-Pandey/Prashant-Pandey.github.io/issues"
-  },
-  "homepage": "https://github.com/Prashant-Pandey/Prashant-Pandey.github.io#readme"
+  "engines": {
+    "node": ">=20"
+  }
 }
